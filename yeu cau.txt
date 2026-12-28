@@ -1,0 +1,7 @@
+Tạo phần mềm để dịch ngược lại file .MCP
+- từ file backup khôi phục lại được file sang định dạng .mcp giống  "chuong trinh.MCP"
+-đang cần dịch lại vì khi nạp xuông họ đã không cho upload nên không thể biên dịch ngược theo công cụ của hãng được.
+-2 Folder "upload" và "khong upload" chính là chương trình download xuống màn hình (trong thư mục McgsPro có  file #BKCompreProj.bin thì có thể upload bình thường ra file .MCP)
+-Giờ cần xử lý dịch ngược lại lấy file MCP khi không cho upload (ko có #BKCompreProj.bin)  từ "file backup"
+ 
+"tpcbackup" : là công cụ USB của hãng để upload và download trong đó chắc có công thức giải nén lại file .MCP

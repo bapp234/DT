@@ -1,0 +1,3 @@
+#!/bin/sh
+umount /update_logo
+rm -rf /update_logo

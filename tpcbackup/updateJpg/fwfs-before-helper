@@ -1,0 +1,4 @@
+#!/bin/sh
+MISC=$(cat /proc/mtd | grep MISC | awk -F: '{print $1}')
+mkdir /update_logo
+fwfs --block_size=131072 --subblock_size=32768 --block_cycles=500 --read_size=2048 --prog_size=2048 --cache_size=32768 --file_cache_size=32768 --cache_pool_size=2 --block_count=5.0 --lookahead_size=8 /dev/$MISC /update_logo
